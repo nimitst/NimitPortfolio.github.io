@@ -4,418 +4,234 @@
 	html5up.net | @ajlkn
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
-<html>
+<html lang="en">
 	<head>
-		<title>Nimit's Portfolio</title>
+		<title>Nimit Sethi · Advanced Analytics &amp; Gen AI Consultant</title>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<meta name="description" content="" />
-		<meta name="keywords" content="" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="Nimit Sethi: data scientist and Advanced Analytics & Gen AI Consultant in London. ML models, optimisation tools and agentic AI applications." />
 		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/custom.css" />
 	</head>
 	<body class="is-preload">
 
-		<!-- Wrapper -->
-			<div id="wrapper">
+		<div id="wrapper">
 
-				<!-- Intro -->
-					<section class="intro">
-						<header>
-							<h1>Nimit's Portfolio Website</h1>
-							<p>Data Analyst projects showcased by <a href="https://www.linkedin.com/in/nimit-sethi-27a706190/">@Nimit</a>
-							<ul class="actions">
-								<li><a href="#first" class="arrow scrolly"><span class="label">Next</span></a></li>
-							</ul>
-						</header>
-						<div class="content">
-							<span class="image fill" data-position="center"><img src="images/IMG_9352.jpeg" alt="" /></span>
-						</div>
-					</section>
+			<!-- Intro -->
+				<section class="intro">
+					<header>
+						<h1>Nimit Sethi</h1>
+						<p class="headline">Advanced Analytics &amp; Gen AI Consultant</p>
+						<p class="sub">Physics BSc (Warwick, 2:1) · London</p>
+						<ul class="actions">
+							<li><a href="#about" class="arrow scrolly"><span class="label">Next</span></a></li>
+						</ul>
+					</header>
+					<div class="content">
+						<span class="image fill" data-position="center"><img src="images/IMG_9352.jpeg" alt="" /></span>
+					</div>
+				</section>
 
-				<!-- Section -->
-					<section id="first">
-  						<header>
-    						<h2>DNF Analysis in Formula 1 from 1950 to 2024</h2>
-    						<a href="https://public.tableau.com/app/profile/nimit.sethi/viz/F1_DNFs_TableauDashboard/Dashboard1" target="_blank">
-      						View the Tableau Dashboard
-    						</a>
-  						</header>
-  							<div class="content">
-    						<p><strong>Driven by my passion for Formula 1,</strong> I explored over 800 races to uncover how reliability and performance have evolved over time. Using SQL, I extracted and organized the data by driver, constructor, and decade, revealing fascinating trends across the sport’s history. After refining and transforming the dataset, I brought the insights to life through an interactive Tableau dashboard that visualizes DNF patterns, constructor reliability, and how performance has shifted through the decades.</p>
-    						<a href="https://public.tableau.com/app/profile/nimit.sethi/viz/F1_DNFs_TableauDashboard/Dashboard1" target="_blank">
-      							<span class="image main">
-        						<img src="images/tbldsh.jpg" alt="Formula 1 DNF Tableau Dashboard Preview" />
-      						</span>
-    						</a>
-  							</div>
-							</section>
+			<!-- About -->
+				<section id="about">
+					<header>
+						<h2>About</h2>
+					</header>
+					<div class="content">
+						<p class="lede">Data scientist with a year of consulting experience at Kubrick Group, building ML models, optimisation tools and agentic AI applications for client and capstone projects.</p>
+						<p>Five data and ML certifications (Databricks ML, Data Analyst and Generative AI Engineer Associate; Databricks Fundamentals; Dataiku Core Designer). Interested in insurance, manufacturing and analytics consulting.</p>
+						<ul class="link-row">
+							<li><a href="https://www.linkedin.com/in/nimit-sethi-27a706190/" target="_blank" rel="noopener">LinkedIn</a></li>
+							<li><a href="https://github.com/nimitst" target="_blank" rel="noopener">GitHub</a></li>
+							<li><a href="assets/Nimit-Sethi-CV.pdf" target="_blank" rel="noopener">CV (PDF)</a></li>
+							<li><a href="mailto:nimitsethi13@gmail.com">nimitsethi13@gmail.com</a></li>
+						</ul>
+					</div>
+				</section>
 
-				<!-- Section -->
-											
-						<section>
-						<header>
-							<h2>Movie Correlation Analysis</h2>
-							<a href="https://github.com/nimitst/PortfolioProjects/blob/main/MovieCorrelationProject.ipynb" target="_blank">
-							View the Python Script for Movie Correlation Project
-							</a>
-						</header>
-						<div class="content">
-							<p><strong>Curious about what makes a movie successful,</strong> I explored a large dataset of films to find patterns behind box office performance. Using Pandas and NumPy, I cleaned and prepared the data — handling missing values, refining data types, and extracting key features from text columns. Through statistical correlation analysis, I uncovered which factors had the strongest impact on profitability and audience engagement. To bring these insights to life, I created clear, compelling visualizations using Seaborn and Matplotlib.</p>
-						<a href="https://github.com/nimitst/PortfolioProjects/blob/main/MovieCorrelationProject.ipynb" target="_blank">
-      							<span class="image main">
-        						<img src="images/corrmatrix.jpg" alt="MovieCorrelationProject" />
-      						</span>
-    						</a>
-						</div>
-						</section>
-			<!-- Section -->
-											
-						<section>
-						<header>
-							<h2>Nashville Housing Analysis</h2>
-							<a href="https://github.com/nimitst/PortfolioProjects/blob/main/SQLQueryNashvilleHousing.sql" target="_blank">
-							View the SQL Query for Nashville Housing Project
-							</a>
-						</header>
-						<div class="content">
-							<p>Working with a large Nashville housing dataset, I set out to transform unstructured, inconsistent data into a clean and reliable foundation for analysis. Using SQL Server, I began by standardising the date formats with the CONVERT() function and creating new columns to store the cleaned values. To address missing property addresses, I implemented a self-join on the ParcelID field, allowing records with null values to inherit the correct address data. I then used string functions such as SUBSTRING() and PARSENAME() to decompose full address fields into separate columns for street, city, and state. This improved data granularity and usability.</p>
-							<p>To enhance data consistency, I normalized categorical values in the SoldAsVacant field using CASE statements, converting ambiguous “Y” and “N” entries into clear “Yes” and “No” labels. I also applied a Common Table Expression (CTE) with the ROW_NUMBER() function to identify and remove duplicate records, ensuring data integrity. Finally, I streamlined the dataset by dropping redundant columns, leaving behind a clean, well-structured database ready for advanced analytics and reporting.</p>
-						<a href="https://github.com/nimitst/PortfolioProjects/blob/main/SQLQueryNashvilleHousing.sql" target="_blank">
-      							
-    						</a>
-						</div>
-						</section>
+			<!-- Featured projects -->
+				<section id="featured">
+					<header>
+						<h2>Featured projects</h2>
+					</header>
+					<div class="content">
+						<div class="cards">
 
-				<!-- Elements -->
-				<!--
-					<section>
-						<header>
-							<h2>Elements</h2>
-						</header>
-						<div class="content">
-
-							<section>
-								<header>
-									<h3>Text</h3>
-								</header>
-								<div class="content">
-									<p>This is <b>bold</b> and this is <strong>strong</strong>. This is <i>italic</i> and this is <em>emphasized</em>.
-									This is <sup>superscript</sup> text and this is <sub>subscript</sub> text.
-									This is <u>underlined</u> and this is code: <code>for (;;) { ... }</code>. Finally, <a href="#">this is a link</a>.</p>
-									<hr />
-									<h2>Heading Level 2</h2>
-									<h3>Heading Level 3</h3>
-									<h4>Heading Level 4</h4>
-									<h5>Heading Level 5</h5>
-									<hr />
-									<h5>Blockquote</h5>
-									<blockquote>Fringilla nisl. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan faucibus. Vestibulum ante ipsum primis in faucibus lorem ipsum dolor sit amet nullam adipiscing eu felis.</blockquote>
-									<h5>Preformatted</h5>
-									<pre><code>i = 0;
-
-while (!deck.isInOrder()) {
-  print 'Iteration ' + i;
-  deck.shuffle();
-  i++;
-}
-
-print 'Sorted in ' + i + ' iterations.';</code></pre>
-								</div>
-							</section>
-
-							<section>
-								<header>
-									<h3>Lists</h3>
-								</header>
-								<div class="content">
-
-									<h4>Unordered</h4>
-									<ul>
-										<li>Dolor pulvinar etiam.</li>
-										<li>Sagittis adipiscing.</li>
-										<li>Felis enim feugiat.</li>
-									</ul>
-
-									<h4>Alternate</h4>
-									<ul class="alt">
-										<li>Dolor pulvinar etiam.</li>
-										<li>Sagittis adipiscing.</li>
-										<li>Felis enim feugiat.</li>
-									</ul>
-
-									<h4>Ordered</h4>
-									<ol>
-										<li>Dolor pulvinar etiam.</li>
-										<li>Etiam vel felis viverra.</li>
-										<li>Felis enim feugiat.</li>
-										<li>Dolor pulvinar etiam.</li>
-										<li>Etiam vel felis lorem.</li>
-										<li>Felis enim et feugiat.</li>
-									</ol>
-									<h4>Icons</h4>
-									<ul class="icons">
-										<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-										<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-										<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-										<li><a href="#" class="icon brands fa-github"><span class="label">Github</span></a></li>
-									</ul>
-
-									<h4>Actions</h4>
-									<ul class="actions">
-										<li><a href="#" class="button primary">Default</a></li>
-										<li><a href="#" class="button">Default</a></li>
-									</ul>
-									<ul class="actions stacked">
-										<li><a href="#" class="button primary">Default</a></li>
-										<li><a href="#" class="button">Default</a></li>
-									</ul>
-								</div>
-							</section>
-
-							<section>
-								<header>
-									<h3>Table</h3>
-								</header>
-								<div class="content">
-									<h4>Default</h4>
-									<div class="table-wrapper">
-										<table>
-											<thead>
-												<tr>
-													<th>Name</th>
-													<th>Description</th>
-													<th>Price</th>
-												</tr>
-											</thead>
-											<tbody>
-												<tr>
-													<td>Item One</td>
-													<td>Ante turpis integer aliquet porttitor.</td>
-													<td>29.99</td>
-												</tr>
-												<tr>
-													<td>Item Two</td>
-													<td>Vis ac commodo adipiscing arcu aliquet.</td>
-													<td>19.99</td>
-												</tr>
-												<tr>
-													<td>Item Three</td>
-													<td> Morbi faucibus arcu accumsan lorem.</td>
-													<td>29.99</td>
-												</tr>
-												<tr>
-													<td>Item Four</td>
-													<td>Vitae integer tempus condimentum.</td>
-													<td>19.99</td>
-												</tr>
-												<tr>
-													<td>Item Five</td>
-													<td>Ante turpis integer aliquet porttitor.</td>
-													<td>29.99</td>
-												</tr>
-											</tbody>
-											<tfoot>
-												<tr>
-													<td colspan="2"></td>
-													<td>100.00</td>
-												</tr>
-											</tfoot>
-										</table>
-									</div>
-
-									<h4>Alternate</h4>
-									<div class="table-wrapper">
-										<table class="alt">
-											<thead>
-												<tr>
-													<th>Name</th>
-													<th>Description</th>
-													<th>Price</th>
-												</tr>
-											</thead>
-											<tbody>
-												<tr>
-													<td>Item One</td>
-													<td>Ante turpis integer aliquet porttitor.</td>
-													<td>29.99</td>
-												</tr>
-												<tr>
-													<td>Item Two</td>
-													<td>Vis ac commodo adipiscing arcu aliquet.</td>
-													<td>19.99</td>
-												</tr>
-												<tr>
-													<td>Item Three</td>
-													<td> Morbi faucibus arcu accumsan lorem.</td>
-													<td>29.99</td>
-												</tr>
-												<tr>
-													<td>Item Four</td>
-													<td>Vitae integer tempus condimentum.</td>
-													<td>19.99</td>
-												</tr>
-												<tr>
-													<td>Item Five</td>
-													<td>Ante turpis integer aliquet porttitor.</td>
-													<td>29.99</td>
-												</tr>
-											</tbody>
-											<tfoot>
-												<tr>
-													<td colspan="2"></td>
-													<td>100.00</td>
-												</tr>
-											</tfoot>
-										</table>
-									</div>
-								</div>
-							</section>
-
-							<section>
-								<header>
-									<h3>Buttons</h3>
-								</header>
-								<div class="content">
-									<ul class="actions">
-										<li><a href="#" class="button primary">Primary</a></li>
-										<li><a href="#" class="button">Default</a></li>
-									</ul>
-									<ul class="actions">
-										<li><a href="#" class="button large">Large</a></li>
-										<li><a href="#" class="button">Default</a></li>
-										<li><a href="#" class="button small">Small</a></li>
-									</ul>
-									<ul class="actions">
-										<li><a href="#" class="button primary icon solid fa-download">Icon</a></li>
-										<li><a href="#" class="button icon solid fa-download">Icon</a></li>
-									</ul>
-									<ul class="actions">
-										<li><span class="button primary disabled">Disabled</span></li>
-										<li><span class="button disabled">Disabled</span></li>
-									</ul>
-								</div>
-							</section>
-
-							<section>
-								<header>
-									<h3>Form</h3>
-								</header>
-								<div class="content">
-									<form method="post" action="#">
-										<div class="fields">
-											<div class="field half">
-												<label for="demo-name">Name</label>
-												<input type="text" name="demo-name" id="demo-name" value="" placeholder="Jane Doe" />
-											</div>
-											<div class="field half">
-												<label for="demo-email">Email</label>
-												<input type="email" name="demo-email" id="demo-email" value="" placeholder="jane@untitled.tld" />
-											</div>
-											<div class="field">
-												<label for="demo-category">Category</label>
-												<select name="demo-category" id="demo-category">
-													<option value="">-</option>
-													<option value="1">Manufacturing</option>
-													<option value="1">Shipping</option>
-													<option value="1">Administration</option>
-													<option value="1">Human Resources</option>
-												</select>
-											</div>
-											<div class="field half">
-												<input type="radio" id="demo-priority-low" name="demo-priority" checked>
-												<label for="demo-priority-low">Low</label>
-											</div>
-											<div class="field half">
-												<input type="radio" id="demo-priority-high" name="demo-priority">
-												<label for="demo-priority-high">High</label>
-											</div>
-											<div class="field half">
-												<input type="checkbox" id="demo-copy" name="demo-copy">
-												<label for="demo-copy">Email me a copy</label>
-											</div>
-											<div class="field half">
-												<input type="checkbox" id="demo-human" name="demo-human" checked>
-												<label for="demo-human">Not a robot</label>
-											</div>
-											<div class="field">
-												<label for="demo-message">Message</label>
-												<textarea name="demo-message" id="demo-message" placeholder="Enter your message" rows="6"></textarea>
-											</div>
-										</div>
-										<ul class="actions">
-											<li><input type="submit" value="Send Message" class="primary" /></li>
-											<li><input type="reset" value="Reset" /></li>
-										</ul>
-									</form>
-								</div>
-							</section>
-
-						</div>
-					</section>
-				-->
-
-				<!-- Section -->
-					<section id="contact">
-						<header>
-							<h2>Get in Touch</h2>
-						</header>
-						<div class="content">
-							<p>Feel free to contact me by filling in the form below. I’ll get back to you as soon as possible!</p>
-							<form method="POST" action="https://formspree.io/f/xkgqdedp">
-							<div class="fields">
-								<div class="field half">
-								<input type="text" name="name" id="name" placeholder="Name" required />
-								</div>
-								<div class="field half">
-								<input type="text" name="company" id="company" placeholder="Company" />
-								</div>
-								<div class="field half">
-								<input type="email" name="email" id="email" placeholder="Email" required />
-								</div>
-								<div class="field">
-								<textarea name="message" id="message" placeholder="Message" rows="7" required></textarea>
-								</div>
-							</div>
-							<ul class="actions">
-								<li><input type="submit" value="Send Message" class="button primary" /></li>
-							</ul>
-							</form>
-						</div>
-						<footer id="footer">
-							<ul class="items">
-								<li>
-								<h3>Email</h3>
-								<a href="mailto:nimitsethi13@gmail.com">nimitsethi13@gmail.com</a>
-								</li>
-								<li>
-								<h3>Phone</h3>
-								<a href="tel:+447400534220">07400 534220</a>
-								</li>
-								<li>
-								<h3>Address</h3>
-								<span>Bedfont, Greater London, TW14</span>
-								</li>
-								<li>
-								<h3>Profiles</h3>
-								<ul class="icons">
-									<li>
-									<a href="https://www.linkedin.com/in/nimit-sethi-27a706190/" class="icon brands fa-linkedin-in" target="_blank" rel="noopener">
-										<span class="label">LinkedIn</span>
-									</a>
-									</li>
-									<li>
-									<a href="https://github.com/nimitst" class="icon brands fa-github" target="_blank" rel="noopener">
-										<span class="label">GitHub</span>
-									</a>
-									</li>
+							<article class="card">
+								<span class="eyebrow">Kubrick · Sep–Nov 2026</span>
+								<a class="thumb" href="projects/supply-chain-optimisation.html"><img src="images/projects/sc-network-graph.png" alt="Supply network graph from the planning app" loading="lazy" /></a>
+								<h3><a href="projects/supply-chain-optimisation.html">Supply chain planning &amp; optimisation app</a></h3>
+								<p class="result">Base plan served 100% of demand (9,301.8 units) at €4.42M: 1.1% below the reference benchmark plan (€4.47M) and under the €4.51M cost ceiling.</p>
+								<p>Full-stack decision-support app that lets a planner change the supply network, re-optimise the plan and trace every order and cost.</p>
+								<ul class="tags">
+									<li>Python</li><li>Pyomo</li><li>HiGHS</li><li>MILP</li><li>FastAPI</li><li>PostgreSQL</li><li>React</li><li>TypeScript</li><li>Docker</li>
 								</ul>
+								<a class="more" href="projects/supply-chain-optimisation.html">Read the case study →</a>
+							</article>
+
+							<article class="card">
+								<span class="eyebrow">Personal · Live</span>
+								<a class="thumb" href="projects/f1analytics.html"><img src="images/projects/f1-race-predictor.png" alt="Race Predictor on f1analytics.co.uk" loading="lazy" /></a>
+								<h3><a href="projects/f1analytics.html">f1analytics.co.uk: F1 race analytics &amp; Race Predictor</a></h3>
+								<p class="result">A deployed, publicly accessible ML application, live at <a href="https://f1analytics.co.uk" target="_blank" rel="noopener">f1analytics.co.uk</a>.</p>
+								<p>Live website with an ML model that predicts each driver's qualifying and race finishing positions, plus animated race visualisations.</p>
+								<ul class="tags">
+									<li>Python</li><li>FastF1</li><li>LightGBM</li><li>scikit-learn</li><li>FastAPI</li><li>Next.js</li><li>Plotly</li><li>Vercel</li>
+								</ul>
+								<a class="more" href="projects/f1analytics.html">Read the case study →</a>
+							</article>
+
+							<article class="card">
+								<span class="eyebrow">Kubrick capstone · simulated client</span>
+								<h3><a href="projects/customer-churn.html">Customer churn prediction: "Meridian Savings"</a></h3>
+								<p class="result">ROC-AUC 0.906; recall 85% at 17% precision.</p>
+								<p>LightGBM model predicting savings-customer churn from about 2.7M monthly banking records, with calibrated probabilities and SHAP explanations for stakeholders.</p>
+								<ul class="tags">
+									<li>Python</li><li>pandas</li><li>scikit-learn</li><li>LightGBM</li><li>SHAP</li><li>Streamlit</li>
+								</ul>
+								<a class="more" href="projects/customer-churn.html">Read the case study →</a>
+							</article>
+
+
+							<article class="card">
+								<span class="eyebrow">Kubrick client project · Aug–Sep 2026</span>
+								<h3><a href="projects/donor-retention.html">Donor retention analysis for Ovarian Cancer Action</a></h3>
+								<p class="result">The charity adopted four of my recommendations, including a regular-giving test for 441 donors identified with RFM segmentation.</p>
+								<p>Analysis of 189,000+ donation records for Ovarian Cancer Action, a UK health charity, showing who its regular donors were and how they behaved.</p>
+								<ul class="tags">
+									<li>Python</li><li>SQL</li><li>Power BI</li><li>RFM segmentation</li>
+								</ul>
+								<a class="more" href="projects/donor-retention.html">Read the case study →</a>
+							</article>
+
+						</div>
+					</div>
+				</section>
+
+
+			<!-- Experience -->
+				<section id="experience">
+					<header>
+						<h2>Experience</h2>
+					</header>
+					<div class="content">
+						<ol class="timeline">
+							<li>
+								<span class="when">Feb 2026 – Dec 2026</span>
+								<h3>Advanced Analytics &amp; Gen AI Consultant, Kubrick Group</h3>
+								<p>15 weeks of training (ML, GenAI, advanced analytics), then client and internal projects: supply chain optimisation, donor analysis for Ovarian Cancer Action, and an AI upskilling programme.</p>
+							</li>
+							<li>
+								<span class="when">2020 – 2023</span>
+								<h3>BSc Physics, University of Warwick</h3>
+								<p>Upper Second Class Honours.</p>
+							</li>
+						</ol>
+					</div>
+				</section>
+
+			<!-- Certifications -->
+				<section id="certifications">
+					<header>
+						<h2>Certifications</h2>
+					</header>
+					<div class="content">
+						<ul class="alt">
+							<li><a href="https://credentials.databricks.com/6a3c74b9-ea50-4065-93e6-01cf19063a26" target="_blank" rel="noopener">Databricks Certified Machine Learning Engineer Associate</a></li>
+							<li>Databricks Certified Data Analyst Associate</li>
+							<li><a href="https://credentials.databricks.com/08449114-0943-4e3c-af0a-6c811ee46c1b" target="_blank" rel="noopener">Databricks Certified Generative AI Engineer Associate</a></li>
+							<li><a href="https://credentials.databricks.com/36f69fcf-16b0-4f35-8443-21ed27bc292b" target="_blank" rel="noopener">Databricks Fundamentals</a></li>
+							<li><a href="https://verify.skilljar.com/c/vp9p98ude57t" target="_blank" rel="noopener">Dataiku Core Designer</a></li>
+						</ul>
+					</div>
+				</section>
+
+			<!-- Skills -->
+				<section id="skills">
+					<header>
+						<h2>Skills</h2>
+					</header>
+					<div class="content">
+						<dl class="skills">
+							<dt>Languages</dt>
+							<dd><ul class="tags"><li>Python</li><li>SQL</li><li>TypeScript (React)</li></ul></dd>
+							<dt>ML / data</dt>
+							<dd><ul class="tags"><li>pandas</li><li>scikit-learn</li><li>LightGBM</li><li>SHAP</li><li>PySpark</li><li>MLflow</li><li>Bayesian statistics</li></ul></dd>
+							<dt>Optimisation</dt>
+							<dd><ul class="tags"><li>Pyomo</li><li>HiGHS</li><li>Mixed-integer linear programming</li></ul></dd>
+							<dt>GenAI</dt>
+							<dd><ul class="tags"><li>LangGraph</li><li>LangChain</li><li>RAG</li><li>ChromaDB</li><li>Azure OpenAI</li><li>Agentic workflows</li><li>Claude Code</li></ul></dd>
+							<dt>Platforms</dt>
+							<dd><ul class="tags"><li>Databricks (Unity Catalog, MLflow)</li><li>Dataiku</li><li>Power BI</li><li>Docker</li><li>PostgreSQL</li></ul></dd>
+							<dt>Web / deployment</dt>
+							<dd><ul class="tags"><li>FastAPI</li><li>Next.js</li><li>Streamlit</li><li>Vercel</li><li>Railway</li></ul></dd>
+							<dt>Ways of working</dt>
+							<dd><ul class="tags"><li>Scrum (Scrum Master)</li><li>Stakeholder presentations</li><li>Client consulting</li></ul></dd>
+						</dl>
+					</div>
+				</section>
+
+			<!-- Contact -->
+				<section id="contact">
+					<header>
+						<h2>Get in Touch</h2>
+					</header>
+					<div class="content">
+						<p>Feel free to contact me by filling in the form below. I’ll get back to you as soon as possible!</p>
+						<form method="POST" action="https://formspree.io/f/xkgqdedp">
+						<div class="fields">
+							<div class="field half">
+							<input type="text" name="name" id="name" placeholder="Name" required />
+							</div>
+							<div class="field half">
+							<input type="text" name="company" id="company" placeholder="Company" />
+							</div>
+							<div class="field half">
+							<input type="email" name="email" id="email" placeholder="Email" required />
+							</div>
+							<div class="field">
+							<textarea name="message" id="message" placeholder="Message" rows="7" required></textarea>
+							</div>
+						</div>
+						<ul class="actions">
+							<li><input type="submit" value="Send Message" class="button primary" /></li>
+						</ul>
+						</form>
+					</div>
+					<footer id="footer">
+						<ul class="items">
+							<li>
+							<h3>Email</h3>
+							<a href="mailto:nimitsethi13@gmail.com">nimitsethi13@gmail.com</a>
+							</li>
+							<li>
+							<h3>Phone</h3>
+							<a href="tel:+447400534220">07400 534220</a>
+							</li>
+							<li>
+							<h3>Address</h3>
+							<span>Bedfont, Greater London, TW14</span>
+							</li>
+							<li>
+							<h3>Profiles</h3>
+							<ul class="icons">
+								<li>
+								<a href="https://www.linkedin.com/in/nimit-sethi-27a706190/" class="icon brands fa-linkedin-in" target="_blank" rel="noopener">
+									<span class="label">LinkedIn</span>
+								</a>
+								</li>
+								<li>
+								<a href="https://github.com/nimitst" class="icon brands fa-github" target="_blank" rel="noopener">
+									<span class="label">GitHub</span>
+								</a>
 								</li>
 							</ul>
-							</footer>
-					</section>
+							</li>
+						</ul>
+					</footer>
+				</section>
 
-
-			</div>
+		</div>
 
 		<!-- Scripts -->
 			<script src="assets/js/jquery.min.js"></script>

@@ -1,0 +1,84 @@
+<!DOCTYPE HTML>
+<!--
+	Paradigm Shift by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html lang="en">
+	<head>
+		<title>f1analytics.co.uk: F1 race analytics &amp; Race Predictor · Nimit Sethi</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="Live website with an ML model that predicts each driver's qualifying and race finishing positions, plus animated race visualisations." />
+		<link rel="stylesheet" href="../assets/css/main.css" />
+		<link rel="stylesheet" href="../assets/css/custom.css" />
+	</head>
+	<body class="is-preload">
+		<div id="wrapper">
+
+			<section>
+				<header>
+					<a class="back-link" href="../index.html#featured">← All projects</a>
+					<h2>Overview</h2>
+				</header>
+				<div class="content">
+					<h1 class="project-title">f1analytics.co.uk: F1 race analytics &amp; Race Predictor</h1><p class="meta">Personal project · Live</p><p class="lede">Live website with an ML model that predicts each driver's qualifying and race finishing positions, plus animated race visualisations.</p><div class="callout"><p><strong>A deployed, publicly accessible ML application, live at <a href="https://f1analytics.co.uk" target="_blank" rel="noopener">f1analytics.co.uk</a>.</strong></p></div><ul class="tags"><li>Python</li><li>FastF1</li><li>LightGBM</li><li>scikit-learn</li><li>FastAPI</li><li>Next.js</li><li>Plotly</li><li>Vercel</li></ul>
+				</div>
+			</section>
+			<section>
+				<header>
+					<h2>Problem</h2>
+				</header>
+				<div class="content">
+					<p>Race data is freely available but rarely presented in a visually polished, interactive way, and few fan sites show predictions.</p>
+				</div>
+			</section>
+			<section>
+				<header>
+					<h2>What I built</h2>
+				</header>
+				<div class="content">
+					<ul><li><strong>Race Predictor:</strong> an ML model using FastF1 data to predict qualifying and race finishing positions, served by a FastAPI backend.</li><li><strong>Race gap tracker:</strong> animated gap-to-leader visualisation (first built for the 2024 Monaco GP).</li><li>Moved from a Streamlit prototype to a Next.js frontend with a FastAPI backend.</li><li><strong>Deployment:</strong> custom domain and DNS (IONOS to Vercel), backend hosting (first on Railway, now self-hosted), and security headers (CSP, CORS, COEP/COOP/CORP).</li></ul><figure class="shot"><a href="../images/projects/f1-race-predictor.png" target="_blank" rel="noopener"><img src="../images/projects/f1-race-predictor.png" alt="Race Predictor: win, podium and points probabilities from 10,000 Monte Carlo race simulations, with each driver's predicted finish and range." loading="lazy" /></a><figcaption>Race Predictor: win, podium and points probabilities from 10,000 Monte Carlo race simulations, with each driver's predicted finish and range.</figcaption></figure><figure class="shot"><a href="../images/projects/f1-gap-tracker.png" target="_blank" rel="noopener"><img src="../images/projects/f1-gap-tracker.png" alt="Race gap tracker: gap to the leader lap by lap, with replay controls, pit stops and safety-car periods marked." loading="lazy" /></a><figcaption>Race gap tracker: gap to the leader lap by lap, with replay controls, pit stops and safety-car periods marked.</figcaption></figure><figure class="shot"><a href="../images/projects/f1-tyre-strategy.png" target="_blank" rel="noopener"><img src="../images/projects/f1-tyre-strategy.png" alt="Tyre strategy: each driver's stints and compounds across the race." loading="lazy" /></a><figcaption>Tyre strategy: each driver's stints and compounds across the race.</figcaption></figure><figure class="shot"><a href="../images/projects/f1-strategy-simulator.png" target="_blank" rel="noopener"><img src="../images/projects/f1-strategy-simulator.png" alt="Strategy simulator: projected race time for a chosen stint plan, fitted to the race's pace and tyre degradation." loading="lazy" /></a><figcaption>Strategy simulator: projected race time for a chosen stint plan, fitted to the race's pace and tyre degradation.</figcaption></figure><figure class="shot"><a href="../images/projects/f1-telemetry.png" target="_blank" rel="noopener"><img src="../images/projects/f1-telemetry.png" alt="Telemetry overlay: speed, throttle, brake and time delta for two drivers' fastest laps." loading="lazy" /></a><figcaption>Telemetry overlay: speed, throttle, brake and time delta for two drivers' fastest laps.</figcaption></figure><figure class="shot"><a href="../images/projects/f1-pace-distribution.png" target="_blank" rel="noopener"><img src="../images/projects/f1-pace-distribution.png" alt="Pace distribution on clean laps, by driver." loading="lazy" /></a><figcaption>Pace distribution on clean laps, by driver.</figcaption></figure><figure class="shot"><a href="../images/projects/f1-race-pace.png" target="_blank" rel="noopener"><img src="../images/projects/f1-race-pace.png" alt="Race pace: median lap time gap to the fastest driver, excluding safety-car and pit laps." loading="lazy" /></a><figcaption>Race pace: median lap time gap to the fastest driver, excluding safety-car and pit laps.</figcaption></figure><figure class="shot"><a href="../images/projects/f1-pit-stops.png" target="_blank" rel="noopener"><img src="../images/projects/f1-pit-stops.png" alt="Pit stop performance: pit-lane time loss for every stop, fastest first." loading="lazy" /></a><figcaption>Pit stop performance: pit-lane time loss for every stop, fastest first.</figcaption></figure>
+				</div>
+			</section>
+			<section>
+				<header>
+					<h2>Tech stack</h2>
+				</header>
+				<div class="content">
+					<ul class="tags"><li>Python</li><li>FastF1</li><li>LightGBM</li><li>scikit-learn</li><li>FastAPI</li><li>Next.js</li><li>Plotly</li><li>Vercel</li></ul>
+				</div>
+			</section>
+			<section>
+				<header>
+					<h2>Results</h2>
+				</header>
+				<div class="content">
+					<ul class="results"><li>A deployed, publicly accessible ML application, live at <a href="https://f1analytics.co.uk" target="_blank" rel="noopener">f1analytics.co.uk</a>.</li><li>Predicted the winner in 11 of 23 races (rank correlation 0.64), after finding and fixing leakage in the evaluation that had overstated accuracy (winners 20/20, rank correlation 0.91).</li><li>Rebuilt the evaluation as walk-forward backtesting on 93 races, where the model matches the starting-grid baseline (rank correlation 0.66 each).</li><li>50–100 visitors a month at peak.</li></ul>
+				</div>
+			</section>
+			<section>
+				<header>
+					<h2>What I'd do next</h2>
+				</header>
+				<div class="content">
+					<ul><li>Track the predictor's accuracy against real results, publicly on the site.</li><li>Retrain automatically after each race weekend, with model versioning and drift checks.</li><li>Show position ranges or probabilities instead of single predictions.</li><li>Move to cheaper hosting so the site stays live.</li></ul>
+				</div>
+			</section>
+			<section>
+				<header>
+					<h2>Links</h2>
+				</header>
+				<div class="content">
+					<ul><li><a href="https://f1analytics.co.uk" target="_blank" rel="noopener">f1analytics.co.uk</a></li><li>Code is private.</li></ul><p class="next-project">Next project: <a href="customer-churn.html">Customer churn prediction: "Meridian Savings"</a></p><p><a href="../index.html#featured">← Back to all projects</a></p>
+				</div>
+			</section>
+		</div>
+		<script src="../assets/js/jquery.min.js"></script>
+		<script src="../assets/js/jquery.scrolly.min.js"></script>
+		<script src="../assets/js/browser.min.js"></script>
+		<script src="../assets/js/breakpoints.min.js"></script>
+		<script src="../assets/js/util.js"></script>
+		<script src="../assets/js/main.js"></script>
+	</body>
+</html>

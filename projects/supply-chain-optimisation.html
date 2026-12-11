@@ -1,0 +1,84 @@
+<!DOCTYPE HTML>
+<!--
+	Paradigm Shift by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html lang="en">
+	<head>
+		<title>Supply chain planning &amp; optimisation app · Nimit Sethi</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="Full-stack decision-support app that lets a planner change the supply network, re-optimise the plan and trace every order and cost." />
+		<link rel="stylesheet" href="../assets/css/main.css" />
+		<link rel="stylesheet" href="../assets/css/custom.css" />
+	</head>
+	<body class="is-preload">
+		<div id="wrapper">
+
+			<section>
+				<header>
+					<a class="back-link" href="../index.html#featured">← All projects</a>
+					<h2>Overview</h2>
+				</header>
+				<div class="content">
+					<h1 class="project-title">Supply chain planning &amp; optimisation app</h1><p class="meta">Kubrick · Sep–Nov 2026</p><p class="lede">Full-stack decision-support app that lets a planner change the supply network, re-optimise the plan and trace every order and cost.</p><div class="callout"><p><strong>Base plan served 100% of demand (9,301.8 units) at €4.42M: 1.1% below the reference benchmark plan (€4.47M) and under the €4.51M cost ceiling.</strong></p></div><p>Built on a fictional dataset as a proof of concept to pitch to prospective clients.</p><ul class="tags"><li>Python</li><li>Pyomo</li><li>HiGHS (MILP solver)</li><li>FastAPI</li><li>PostgreSQL</li><li>React</li><li>TypeScript</li><li>Docker</li></ul>
+				</div>
+			</section>
+			<section>
+				<header>
+					<h2>Problem</h2>
+				</header>
+				<div class="content">
+					<p>Multi-tier supply planning (plants, suppliers, transit lanes, shared capacity) where planners need to test scenarios such as a supplier exit or a change in safety stock, and see the cost and service impact.</p>
+				</div>
+			</section>
+			<section>
+				<header>
+					<h2>What I built</h2>
+				</header>
+				<div class="content">
+					<ul><li><strong>Two-step optimisation:</strong> a mixed-integer model (MILP) for orders, production and inventory, then a fixed-plan valuation LP to recalculate true unit costs, iterated over three passes keeping the cheapest plan.</li><li><strong>Service-first (lexicographic) objective:</strong> minimise shortages first, lock that level, then minimise cost.</li><li><strong>Versioned, immutable datasets:</strong> every edit publishes a new version and parent versions are preserved.</li><li><strong>Interactive app:</strong> supply-network graph, scenario comparison, and drill-down from any demand result to its cost components.</li><li><strong>Production-readiness plan:</strong> backups, worker supervision and alerts, approval controls, and a one-team pilot rollout.</li></ul><figure class="shot"><a href="../images/projects/sc-network-graph.png" target="_blank" rel="noopener"><img src="../images/projects/sc-network-graph.png" alt="Supply-network graph: four supplier tiers and the lanes between them (fictional data)." loading="lazy" /></a><figcaption>Supply-network graph: four supplier tiers and the lanes between them (fictional data).</figcaption></figure><figure class="shot"><a href="../images/projects/sc-scenario-comparison.png" target="_blank" rel="noopener"><img src="../images/projects/sc-scenario-comparison.png" alt="Scenario comparison: two supplier-exit data versions under the same policy, with service, cost and value changes explained line by line." loading="lazy" /></a><figcaption>Scenario comparison: two supplier-exit data versions under the same policy, with service, cost and value changes explained line by line.</figcaption></figure><figure class="shot"><a href="../images/projects/sc-workflow.png" target="_blank" rel="noopener"><img src="../images/projects/sc-workflow.png" alt="The planner workflow: choose a dataset, change the data, publish a version, pick the planning rules, solve, then compare and decide." loading="lazy" /></a><figcaption>The planner workflow: choose a dataset, change the data, publish a version, pick the planning rules, solve, then compare and decide.</figcaption></figure>
+				</div>
+			</section>
+			<section>
+				<header>
+					<h2>Tech stack</h2>
+				</header>
+				<div class="content">
+					<ul class="tags"><li>Python</li><li>Pyomo</li><li>HiGHS (MILP solver)</li><li>FastAPI</li><li>PostgreSQL</li><li>React</li><li>TypeScript</li><li>Docker</li></ul>
+				</div>
+			</section>
+			<section>
+				<header>
+					<h2>Results</h2>
+				</header>
+				<div class="content">
+					<ul class="results"><li>Base plan served 100% of demand (9,301.8 units) at €4.42M: €49,503 (1.1%) below the reference benchmark plan (€4.47M) and under the €4.51M cost ceiling.</li><li><strong>Supplier-exit scenario:</strong> bringing one 435-unit order forward a week preserved full service.</li><li><strong>Stock-buffer scenario:</strong> quantified a €9,809 premium for the higher buffer.</li><li>Iterating beyond the first feasible plan cut cost by about €22,100 in one scenario.</li><li>142 automated tests passing; 105 validation controls passed on a test fixture.</li></ul>
+				</div>
+			</section>
+			<section>
+				<header>
+					<h2>What I'd do next</h2>
+				</header>
+				<div class="content">
+					<ul><li>Stronger pre-publication data validation.</li><li>A UI for creating policy versions (currently command line).</li><li>A cross-platform worker (Windows support).</li></ul>
+				</div>
+			</section>
+			<section>
+				<header>
+					<h2>Links</h2>
+				</header>
+				<div class="content">
+					<ul><li><a href="https://github.com/nimitst/supply_chain_optimisation_project" target="_blank" rel="noopener">GitHub repository</a></li></ul><p class="next-project">Next project: <a href="f1analytics.html">f1analytics.co.uk: F1 race analytics &amp; Race Predictor</a></p><p><a href="../index.html#featured">← Back to all projects</a></p>
+				</div>
+			</section>
+		</div>
+		<script src="../assets/js/jquery.min.js"></script>
+		<script src="../assets/js/jquery.scrolly.min.js"></script>
+		<script src="../assets/js/browser.min.js"></script>
+		<script src="../assets/js/breakpoints.min.js"></script>
+		<script src="../assets/js/util.js"></script>
+		<script src="../assets/js/main.js"></script>
+	</body>
+</html>

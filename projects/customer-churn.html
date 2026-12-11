@@ -1,0 +1,84 @@
+<!DOCTYPE HTML>
+<!--
+	Paradigm Shift by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html lang="en">
+	<head>
+		<title>Customer churn prediction: "Meridian Savings" · Nimit Sethi</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="LightGBM model predicting savings-customer churn from about 2.7M monthly banking records, with calibrated probabilities and SHAP explanations for stakeholders." />
+		<link rel="stylesheet" href="../assets/css/main.css" />
+		<link rel="stylesheet" href="../assets/css/custom.css" />
+	</head>
+	<body class="is-preload">
+		<div id="wrapper">
+
+			<section>
+				<header>
+					<a class="back-link" href="../index.html#featured">← All projects</a>
+					<h2>Overview</h2>
+				</header>
+				<div class="content">
+					<h1 class="project-title">Customer churn prediction: "Meridian Savings"</h1><p class="meta">Kubrick capstone project · simulated client and data</p><p class="lede">LightGBM model predicting savings-customer churn from about 2.7M monthly banking records, with calibrated probabilities and SHAP explanations for stakeholders.</p><div class="callout"><p><strong>ROC-AUC 0.906; recall 85% at 17% precision.</strong></p></div><p>Capstone project with a simulated client. <strong>My role:</strong> Scrum Master and developer in a five-person team; led sprint planning across three sprints.</p><ul class="tags"><li>Python</li><li>pandas</li><li>scikit-learn</li><li>LightGBM</li><li>SHAP</li><li>Streamlit</li></ul>
+				</div>
+			</section>
+			<section>
+				<header>
+					<h2>Problem</h2>
+				</header>
+				<div class="content">
+					<p>A (simulated) savings bank wanted to identify customers likely to leave, so retention teams could act early.</p>
+				</div>
+			</section>
+			<section>
+				<header>
+					<h2>What I built</h2>
+				</header>
+				<div class="content">
+					<ul><li>Data integrity checks, monthly aggregation and balance computation; churn defined as 1+ month of inactivity and a final balance of £10 or less.</li><li>Feature engineering, a temporal train/test split (to avoid leakage) and an sklearn Pipeline.</li><li>LightGBM model with isotonic-regression calibration.</li><li>SHAP interpretation (beeswarm, waterfall and dependence plots) and a fairness analysis.</li><li>Streamlit dashboard, technical report and stakeholder presentation.</li></ul>
+				</div>
+			</section>
+			<section>
+				<header>
+					<h2>Tech stack</h2>
+				</header>
+				<div class="content">
+					<ul class="tags"><li>Python</li><li>pandas</li><li>scikit-learn</li><li>LightGBM</li><li>SHAP</li><li>Streamlit</li></ul>
+				</div>
+			</section>
+			<section>
+				<header>
+					<h2>Results</h2>
+				</header>
+				<div class="content">
+					<ul class="results"><li>ROC-AUC 0.906.</li><li>Recall 85% at 17% precision, a deliberate trade-off. Losing a savings customer costs far more than a retention offer, so the model was tuned to catch as many likely leavers as possible. Retention teams reach 85% of the customers who would leave, accepting that most of the customers they contact would have stayed anyway.</li></ul><div class="callout"><p><strong>Lesson:</strong> found and fixed target leakage in an early model, and re-ran the analysis.</p></div>
+				</div>
+			</section>
+			<section>
+				<header>
+					<h2>What I'd do next</h2>
+				</header>
+				<div class="content">
+					<ul><li>Choose the decision threshold from retention-offer costs, not a fixed recall target.</li><li>Predict <em>when</em> customers will churn, using survival analysis.</li><li>A/B test the retention action, and use uplift modelling to target the customers it actually changes.</li><li>Schedule scoring and monitoring on Databricks.</li></ul>
+				</div>
+			</section>
+			<section>
+				<header>
+					<h2>Links</h2>
+				</header>
+				<div class="content">
+					<p>Training project; materials not public.</p><p class="next-project">Next project: <a href="donor-retention.html">Donor retention analysis for Ovarian Cancer Action</a></p><p><a href="../index.html#featured">← Back to all projects</a></p>
+				</div>
+			</section>
+		</div>
+		<script src="../assets/js/jquery.min.js"></script>
+		<script src="../assets/js/jquery.scrolly.min.js"></script>
+		<script src="../assets/js/browser.min.js"></script>
+		<script src="../assets/js/breakpoints.min.js"></script>
+		<script src="../assets/js/util.js"></script>
+		<script src="../assets/js/main.js"></script>
+	</body>
+</html>
