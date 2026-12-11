@@ -351,3 +351,64 @@ figure.shot {
 		border: 1px solid var(--line);
 		border-radius: 4px;
 	}
+
+/* ---------- Narrower left column (theme default is 50/50) ----------
+   --split: width of the left (heading) column
+   --pad:   right padding of the heading; the timeline line sits in its middle */
+@media screen and (min-width: 1153px) {
+
+	#wrapper {
+		--split: clamp(24rem, 30vw, 34rem);
+		--pad: 6rem;
+	}
+
+	#wrapper:before {
+		width: var(--split);
+	}
+
+	#wrapper section {
+		grid-template-columns: var(--split) minmax(0, 1fr);
+	}
+
+		#wrapper section > header {
+			width: 100%;
+			padding: 0 var(--pad) 0 2rem;
+		}
+
+		#wrapper section > .content {
+			max-width: 72rem;
+			padding: 0 5rem 0 4rem;
+		}
+
+		#wrapper section > footer {
+			padding: 0 var(--pad) 0 2rem;
+		}
+
+	#wrapper > section > header:before {
+		left: calc(var(--split) - var(--pad) / 2);
+	}
+
+	#wrapper > section > header h1:before,
+	#wrapper > section > header h2:before {
+		right: calc(var(--pad) / -2);
+		width: calc(var(--pad) / 4);
+	}
+
+	#wrapper > section > header h1:after,
+	#wrapper > section > header h2:after {
+		right: calc(var(--pad) / -4);
+	}
+
+	#wrapper > section.intro > header:before {
+		margin-left: calc(var(--split) - var(--pad) / 2 - 2rem);
+	}
+
+	#wrapper > section.intro > header > * {
+		width: auto;
+		max-width: 100%;
+	}
+
+	#wrapper > section:last-of-type > header:after {
+		left: calc(var(--split) - var(--pad) / 2 - 0.25rem + 1px);
+	}
+}
